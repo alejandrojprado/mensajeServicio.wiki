@@ -1,4 +1,4 @@
-# Revisión de implementación : Servicio de mensajes (tipo tweeter)
+# Revisión de implementación : Servicio de mensajes (estilo twitter)
 
 **El servicio esta corriendo en mi cuenta personal de AWS.**
 
@@ -102,7 +102,8 @@ Se eligió implementar el servicio en Fargate (ECS) detrás de un Application Lo
 
 *Logs y Monitoreo: Amazon CloudWatch.
 
-![alt](url)
+<img width="606" height="413" alt="Screenshot 2025-08-07 at 19 13 13" src="https://github.com/user-attachments/assets/a8db69ca-43fd-4229-9653-220f59b628a2" />
+
 
 ## Funcionalidades omitidas en este POC
 ### Autenticación
