@@ -6,3 +6,7 @@ El coverage alcanzado por los test es mínimo , estos fueron creados solo con el
 ## Tests de integración
 
 Los test de integracion, al igual que los test de unidad, solo se creo el repositorio con la estructura necesaria, para integrarlo en el pipeline de deploy. Actualmente se ejecuta un solo test que prueba el flujo completo 
+
+### Colección de Postman 
+
+[Mensaje Service API.postman_collection.json](https://github.com/user-attachments/files/21707553/Mensaje.Service.API.postman_collection.json)
