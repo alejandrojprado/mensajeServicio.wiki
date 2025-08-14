@@ -2,7 +2,9 @@
 
 **El servicio esta corriendo en mi cuenta personal de AWS.**
 
-**DNS del load balancer: MensajeLB-1718382583.us-east-1.elb.amazonaws.com**
+**DNS del load balancer**: http://mensajelb-1718382583.us-east-1.elb.amazonaws.com/ (publico)
+
+** Actualmente con 0 instancias para evitar costos (14 de agosto)**
 
 **Repositorios: **
 * https://github.com/alejandrojprado/mensajeServicio (repositorio del servicio en golang)
